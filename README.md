@@ -1,158 +1,42 @@
-# Chandra Akash Kiran — Data Science, Machine Learning & GenAI Portfolio
+# Chandra Akash Kiran — Data Science & Applied AI Portfolio
 
-Personal portfolio showcasing hands-on projects in **Data Science, Machine Learning, SQL, Business Intelligence, Generative AI, and Retrieval-Augmented Generation (RAG)**.
+A responsive, light-theme personal portfolio for Data Science, Machine Learning and Applied AI opportunities.
 
-I am a **Junior Data Scientist / Machine Learning practitioner** with experience using Python, SQL, Pandas, NumPy, scikit-learn, Streamlit, LangChain, LLMs, and data analytics tools to build end-to-end data and AI solutions.
+## Features
 
-🌐 **Portfolio:** https://chandra-data-science-portfolio.vercel.app
+- Modern light visual design with responsive desktop, tablet and mobile layouts.
+- Recruiter-focused introduction positioning Data Science, Machine Learning and Applied AI together.
+- Filterable project gallery with four verified projects and live/source links.
+- Skills, experience, education, certifications and contact sections.
+- Accessible mobile navigation, keyboard focus states, reduced-motion support and reveal-on-scroll effects.
+- SEO metadata and Person structured data.
+- Static HTML, CSS and vanilla JavaScript. No build step or package installation required.
 
-## Portfolio Focus
+## Projects featured
 
-- Data Science & Exploratory Data Analysis
-- Machine Learning & Classification
-- SQL & Relational Database Design
-- Business Intelligence & Analytics
-- Generative AI, LLMs & RAG
-- Interactive Streamlit Applications
-- Full-Stack AI Application Development
+1. **Enterprise GPT — AI Knowledge Assistant** — [Live](https://enterprise-gpt-self.vercel.app) · [GitHub](https://github.com/chandraAkiran/Enterprise-GPT)
+2. **Tata Steel Machine Failure Prediction** — [Live](https://tata-steel-machine-failure-prediction-cak.streamlit.app) · [GitHub](https://github.com/chandraAkiran/Tata-Steel-Machine-Failure-Prediction)
+3. **Credit Card Fraud Detection** — [Live](https://credit-card-fraud-detection-cakiran.streamlit.app) · [GitHub](https://github.com/chandraAkiran/Credit-Card-Fraud-Detection)
+4. **Zomato SQL Analytics** — [Live](https://zomato-sql-analytics.streamlit.app) · [GitHub](https://github.com/chandraAkashKiran/zomato-sql-analytics)
 
-## Featured Projects
+The Tata Steel-inspired predictive maintenance project uses the public AI4I 2020 synthetic dataset; it does not use actual Tata Steel production records. Metrics shown on the site are from the project README.
 
-### 1. Enterprise GPT — AI Knowledge Assistant
+## Run locally
 
-A full-stack enterprise knowledge assistant that uses **Retrieval-Augmented Generation (RAG)** to answer natural-language questions from uploaded PDF documents.
-
-**Key Features**
-- PDF ingestion, text extraction and chunking
-- Gemini embeddings and ChromaDB vector storage
-- Semantic retrieval and context-grounded LLM responses
-- LangChain agents and multi-LLM support with Gemini and OpenAI
-- Supabase Authentication, PostgreSQL and Storage
-- Chat sessions, conversation history and document management
-- Next.js frontend deployed on Vercel
-- FastAPI backend deployed on Render
-
-**Tech Stack:** Python, FastAPI, LangChain, Gemini, OpenAI, ChromaDB, Supabase, PostgreSQL, Next.js, RAG
-
-**Live Application:** https://infosys-ai-knowledge-assistant.vercel.app  
-**GitHub:** https://github.com/chandraAkiran/infosys-ai-knowledge-assistant
-
----
-
-### 2. Credit Card Fraud Detection — Machine Learning Classification
-
-An end-to-end machine learning project for identifying fraudulent credit-card transactions in a highly imbalanced dataset.
-
-**Key Features**
-- Data preprocessing and feature analysis
-- Class-imbalance handling using SMOTE
-- Logistic Regression and Random Forest model comparison
-- Classification-threshold optimization
-- Interactive Streamlit dashboard for transaction analysis, fraud-risk visualization and model evaluation
-
-**Model Performance**
-- ROC-AUC: **97.81%**
-- F1-score: **82.54%**
-- Precision: **94.55%**
-- Recall: **73.24%**
-- Optimized threshold: **0.68**
-
-**Tech Stack:** Python, Pandas, scikit-learn, Random Forest, Logistic Regression, SMOTE, Streamlit
-
-**Live Application:** https://credit-card-fraud-detection-cakiran.streamlit.app  
-**GitHub:** https://github.com/chandraAkiran/Credit-Card-Fraud-Detection
-
----
-
-### 3. Zomato SQL Analytics — Relational Database & Business Intelligence
-
-A SQL and business analytics project demonstrating relational database design, advanced SQL analysis and interactive visualization.
-
-**Key Features**
-- Normalized relational database design
-- Customers, restaurants, menu items, orders, payments, deliveries and reviews
-- Primary-key and foreign-key relationships
-- JOINs, aggregations, subqueries, CTEs and window functions
-- Revenue and customer-behavior analysis
-- Restaurant-performance and delivery-efficiency analysis
-- Interactive Streamlit application with SQL-driven KPIs, trends and business insights
-
-**Tech Stack:** PostgreSQL, SQL, Data Modeling, JOINs, CTEs, Subqueries, Window Functions, Streamlit
-
-**Live Application:** https://zomato-sql-analytics.streamlit.app  
-**GitHub:** https://github.com/chandraAkiran/zomato-sql-analytics
-
-## Technical Skills
-
-**Programming & Data:** Python, SQL, Pandas, NumPy, PostgreSQL, Excel, Jupyter
-
-**Machine Learning:** scikit-learn, Logistic Regression, Random Forest, SMOTE, Classification, Feature Engineering, Model Evaluation, Threshold Optimization
-
-**Data Science:** Data Cleaning, Data Preprocessing, EDA, Statistical Analysis, Data Validation, Imbalanced Data, Precision, Recall, F1-score, ROC-AUC
-
-**GenAI & Applied AI:** LLMs, RAG, LangChain, Google Gemini, OpenAI, Prompt Engineering, Embeddings, ChromaDB, Vector Search, AI Agents
-
-**Visualization & Apps:** Matplotlib, Plotly, Power BI, Tableau, Streamlit, Dashboard Development
-
-**Data Engineering & Backend:** ETL, REST APIs, BeautifulSoup, Selenium, Web Scraping, FastAPI, Supabase, AWS S3
-
-**Cloud & Development:** Git, GitHub, Vercel, Render
-
-## Portfolio Sections
-
-Home · About · Skills · Featured Projects · Professional Experience · Education & Certifications · Contact
-
-## Run Locally
+Open `index.html` in a browser, or run a local static server:
 
 ```bash
-git clone https://github.com/chandraAkiran/chandra-data-science-portfolio.git
-cd chandra-data-science-portfolio
+python -m http.server 8000
 ```
 
-Open `index.html` directly in a browser or use the **VS Code Live Server** extension.
+Then visit <http://localhost:8000>.
 
-## Project Structure
+## Deploy
 
-```text
-chandra-data-science-portfolio/
-├── index.html
-├── style.css
-├── script.js
-├── resume.pdf
-└── README.md
-```
+This is a static site. Upload `index.html`, `style.css`, `script.js`, `README.md` and your `resume.pdf` to the existing GitHub repository, preserving the current `resume.pdf` file. If the repository is connected to Vercel, a push to the configured production branch will trigger deployment.
 
-## Deploy on Vercel
+## Before publishing
 
-1. Push the portfolio files to GitHub.
-2. Import the GitHub repository into Vercel.
-3. Use the default static-site configuration.
-4. Deploy the project.
-5. Future pushes to the connected GitHub branch can trigger new deployments.
-
-## Resume Highlights
-
-- MTech in Computer Science
-- Hands-on Data Science, Machine Learning and GenAI projects
-- Processed and validated **100K+ records**
-- Fraud Detection model achieved **97.81% ROC-AUC**
-- Automated reporting workflows reduced report-generation time by **40%**
-- Built and deployed full-stack RAG and Streamlit applications
-
-## Contact
-
-**Chandra Akash Kiran**  
-Junior Data Scientist | Machine Learning | Python | SQL | GenAI  
-Bengaluru, India  
-Open to Worldwide / APAC Remote Opportunities
-
-**Email:** c9a9kiran@gmail.com  
-**Portfolio:** https://chandra-data-science-portfolio.vercel.app
-**LinkedIn:** https://www.linkedin.com/in/chandra-a-kiran-176743184  
-**GitHub:** https://github.com/chandraAkiran
-
----
-
-If you find these projects useful, feel free to explore the repositories and live applications.
-
-© Chandra Akash Kiran
+- The original `resume.pdf` should remain in the repository root because the hero's resume link points to it.
+- Review the experience details, certification names and contact details for accuracy.
+- Confirm the Zomato source repository URL if it has moved; the repository link has been checked against the GitHub owner and repository name.

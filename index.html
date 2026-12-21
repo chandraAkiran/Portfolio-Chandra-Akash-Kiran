@@ -1,183 +1,181 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Chandra Akash Kiran — Junior Data Scientist, Machine Learning and GenAI portfolio." />
-  <title>Chandra Akash Kiran | Data Scientist & ML</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="Chandra Akash Kiran — Data Science, Machine Learning and Applied AI portfolio. Explore end-to-end ML, predictive maintenance, analytics and RAG projects.">
+  <meta property="og:title" content="Chandra Akash Kiran | Data Science & Applied AI">
+  <meta property="og:description" content="Building useful data products with Python, SQL, Machine Learning and Generative AI.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Chandra Akash Kiran | Data Science & Applied AI</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chandra Akash Kiran",
+    "jobTitle": "Data Science and Applied AI Practitioner",
+    "url": "https://chandra-data-science-portfolio.vercel.app",
+    "sameAs": [
+      "https://github.com/chandraAkiran",
+      "https://www.linkedin.com/in/chandra-a-kiran/"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav-wrap">
-    <nav class="nav container">
-      <a class="brand" href="#home">CAK<span>.</span></a>
-      <button class="menu" aria-label="Open navigation">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
-        <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Chandra Akash Kiran home">cak<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">HELLO, I'M</p>
-        <h1>Chandra Akash Kiran</h1>
-        <h2>Junior Data Scientist <span>•</span> Machine Learning <span>•</span> GenAI</h2>
-        <p class="lead">I build data-driven and AI-powered solutions using Python, SQL, Machine Learning, LLMs and Retrieval-Augmented Generation.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">View My Projects</a>
-          <a class="btn" href="resume.pdf" target="_blank">View Resume</a>
+      <div class="hero-copy reveal">
+        <div class="availability"><span class="availability-dot"></span> Open to Data Science & AI opportunities</div>
+        <p class="eyebrow">DATA · INTELLIGENCE · IMPACT</p>
+        <h1>Turning data into <span class="gradient-text">intelligent solutions.</span></h1>
+        <h2>Chandra Akash Kiran <span class="hero-role">— Data Science · Machine Learning · Applied AI</span></h2>
+        <p class="hero-intro">I build practical data and AI applications — from predictive models and analytics dashboards to document-aware GenAI systems. I enjoy taking a problem from raw data to a useful, working solution.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="resume.pdf" target="_blank" rel="noreferrer">View resume <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="quick-links">
-          <a href="https://github.com/chandraAkiran" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/chandra-akash-kiran-176743184" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <div class="social-row">
+          <a href="https://github.com/chandraAkiran" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/chandra-a-kiran/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="mailto:c9a9kiran@gmail.com">Email <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-card">
-        <div class="code-dot-row"><i></i><i></i><i></i></div>
-        <pre><code><span>profile</span> = {
-  "role": "Junior Data Scientist",
-  "focus": [
-    "Machine Learning",
-    "Generative AI",
-    "Data Analytics"
-  ],
-  "stack": [
-    "Python", "SQL",
-    "scikit-learn",
-    "LangChain", "RAG"
-  ],
-  "location": "Bengaluru, India",
-  "remote": True
-}</code></pre>
+
+      <aside class="hero-visual reveal" aria-label="Professional focus">
+        <div class="visual-top"><span>PROFILE / 2026</span><span class="visual-mark">CAK</span></div>
+        <div class="avatar-mark">CA<span>.</span></div>
+        <p class="visual-name">Curious by nature.<br><strong>Builder by practice.</strong></p>
+        <div class="visual-rule"></div>
+        <div class="focus-list">
+          <div><span class="focus-icon">01</span><span>Data Science & Analytics</span><span class="focus-arrow">↗</span></div>
+          <div><span class="focus-icon">02</span><span>Machine Learning</span><span class="focus-arrow">↗</span></div>
+          <div><span class="focus-icon">03</span><span>Generative AI & RAG</span><span class="focus-arrow">↗</span></div>
+          <div><span class="focus-icon">04</span><span>End-to-end AI Applications</span><span class="focus-arrow">↗</span></div>
+        </div>
+        <div class="visual-foot"><span>BENGALURU, INDIA</span><span>BUILD · LEARN · ITERATE</span></div>
+      </aside>
+    </section>
+
+    <section class="trust-strip" aria-label="Core technology areas">
+      <div class="container trust-inner"><span>WORKING ACROSS</span><b>Python</b><i></i><b>SQL</b><i></i><b>Machine Learning</b><i></i><b>RAG & LLMs</b><i></i><b>FastAPI</b><i></i><b>Streamlit</b></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>From data questions<br>to real-world solutions.</h2></div>
+      <div class="about-layout">
+        <div class="about-text reveal">
+          <p class="large-copy">I'm a Computer Science postgraduate with hands-on experience in <strong>data analysis, machine learning and applied Generative AI.</strong></p>
+          <p>My projects bring together data preparation, exploratory analysis, feature engineering, model evaluation, SQL analytics, vector search and API-driven applications. I value clear problem framing, careful validation and solutions that people can actually use.</p>
+          <p>I'm currently interested in opportunities spanning Data Science, Machine Learning and AI Engineering, where I can keep building production-minded skills while solving meaningful business problems.</p>
+        </div>
+        <div class="stats-grid reveal">
+          <article class="stat-card"><strong>100K+</strong><span>Records processed in data workflows</span></article>
+          <article class="stat-card"><strong>97.81%</strong><span>ROC-AUC on fraud detection test set</span></article>
+          <article class="stat-card"><strong>40%</strong><span>Reporting time reduction in internship workflow</span></article>
+        </div>
       </div>
     </section>
 
-    <section class="section alt" id="about">
+    <section class="section section-tint" id="skills">
       <div class="container">
-        <p class="eyebrow">ABOUT</p><h2 class="section-title">Turning data into useful decisions.</h2>
-        <div class="about-grid">
-          <p>I’m a Computer Science postgraduate focused on Data Science, Machine Learning and Generative AI. My work spans data preprocessing, exploratory analysis, feature engineering, imbalanced classification, model evaluation, vector search and AI application development.</p>
-          <div class="stats">
-            <div><strong>100K+</strong><span>records processed</span></div>
-            <div><strong>97.81%</strong><span>fraud model ROC-AUC</span></div>
-            <div><strong>40%</strong><span>reporting time reduction</span></div>
-          </div>
+        <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Tools I use to<br>make things happen.</h2><p class="section-subtitle">A practical mix of analytical foundations, ML techniques and application-building tools.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-index">01</div><h3>Programming & Data</h3><div class="chips"><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>PostgreSQL</span><span>Excel</span><span>Jupyter</span></div></article>
+          <article class="skill-card reveal"><div class="skill-index">02</div><h3>Machine Learning</h3><div class="chips"><span>scikit-learn</span><span>Random Forest</span><span>XGBoost</span><span>SMOTE</span><span>Feature Engineering</span><span>Model Evaluation</span><span>Cross-validation</span></div></article>
+          <article class="skill-card reveal"><div class="skill-index">03</div><h3>Generative & Applied AI</h3><div class="chips"><span>LLMs</span><span>RAG</span><span>LangChain</span><span>OpenAI</span><span>Gemini</span><span>Embeddings</span><span>ChromaDB</span><span>Prompt Engineering</span></div></article>
+          <article class="skill-card reveal"><div class="skill-index">04</div><h3>Apps, APIs & Cloud</h3><div class="chips"><span>FastAPI</span><span>Streamlit</span><span>Next.js</span><span>Supabase</span><span>REST APIs</span><span>Vercel</span><span>Render</span><span>Git & GitHub</span></div></article>
+          <article class="skill-card reveal"><div class="skill-index">05</div><h3>Analytics & Visualization</h3><div class="chips"><span>EDA</span><span>Matplotlib</span><span>Plotly</span><span>Power BI</span><span>Tableau</span><span>Dashboards</span><span>Business Insights</span></div></article>
+          <article class="skill-card reveal"><div class="skill-index">06</div><h3>Data Collection & Automation</h3><div class="chips"><span>ETL</span><span>BeautifulSoup</span><span>Selenium</span><span>Data Validation</span><span>Web Scraping</span><span>Workflow Automation</span></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="skills">
-      <p class="eyebrow">TECHNICAL TOOLKIT</p><h2 class="section-title">Skills</h2>
-      <div class="skill-grid">
-        <article><h3>Programming & Data</h3><p>Python · SQL · Pandas · NumPy · PostgreSQL · Excel · Jupyter</p></article>
-        <article><h3>Machine Learning</h3><p>scikit-learn · Logistic Regression · Random Forest · SMOTE · Feature Engineering · Model Evaluation</p></article>
-        <article><h3>GenAI & Applied AI</h3><p>LLMs · RAG · LangChain · Gemini · OpenAI · Prompt Engineering · Embeddings · ChromaDB · AI Agents</p></article>
-        <article><h3>Visualization</h3><p>Power BI · Tableau · Matplotlib · Plotly · Streamlit · Dashboard Development</p></article>
-        <article><h3>Data & Backend</h3><p>ETL · REST APIs · BeautifulSoup · Selenium · FastAPI · Supabase · AWS S3</p></article>
-        <article><h3>Cloud & Development</h3><p>Git · GitHub · Vercel · Render</p></article>
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects that put<br>ideas into practice.</h2><p class="section-subtitle">A selection of end-to-end work across predictive modeling, analytics and AI-powered applications.</p></div>
+      <div class="project-filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">Generative AI</button>
+        <button class="filter-button" type="button" data-filter="ml" aria-pressed="false">Machine Learning</button>
+        <button class="filter-button" type="button" data-filter="analytics" aria-pressed="false">Analytics</button>
       </div>
+      <div class="projects-grid">
+        <article class="project-card project-featured reveal" data-category="ai">
+          <div class="project-topline"><span class="project-category">GENERATIVE AI · RAG</span><span class="project-id">01</span></div>
+          <div class="project-art art-ai"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="ai-core">AI</div><span class="art-node node-a">PDF</span><span class="art-node node-b">RAG</span><span class="art-node node-c">LLM</span></div>
+          <div class="project-body"><h3>Enterprise GPT <span>— AI Knowledge Assistant</span></h3><p>A full-stack company knowledge assistant that helps employees search internal PDFs and ask natural-language questions with document-grounded responses.</p><ul><li>Document ingestion, chunking, embeddings and ChromaDB retrieval.</li><li>Gemini and OpenAI response generation through a RAG workflow.</li><li>Next.js frontend, FastAPI backend and Supabase authentication/storage.</li></ul><div class="project-stack">Python · FastAPI · Next.js · LangChain · Gemini · OpenAI · ChromaDB · Supabase</div><div class="project-links"><a class="project-link primary-link" href="https://enterprise-gpt-self.vercel.app" target="_blank" rel="noreferrer">Live application ↗</a><a class="project-link" href="https://github.com/chandraAkiran/Enterprise-GPT" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-topline"><span class="project-category">PREDICTIVE MAINTENANCE · ML</span><span class="project-id">02</span></div>
+          <div class="project-art art-machine"><div class="machine-grid"></div><div class="machine-gauge"><span>87.02%</span><small>F1 SCORE</small></div><div class="machine-label">FAILURE RISK / MODEL</div></div>
+          <div class="project-body"><h3>Tata Steel Machine Failure Prediction</h3><p>A predictive-maintenance case study that analyzes machine sensor readings and estimates equipment failure risk using machine learning.</p><ul><li>Compared Logistic Regression, Decision Tree, Random Forest and XGBoost.</li><li>Random Forest selected using cross-validation Average Precision.</li><li>Test results: 99.15% accuracy, 83.82% recall and 87.02% F1.</li></ul><p class="project-note">Dataset note: Tata Steel-inspired case study using the public AI4I 2020 synthetic dataset, not actual Tata Steel production records.</p><div class="project-stack">Python · Pandas · scikit-learn · Random Forest · XGBoost · Streamlit</div><div class="project-links"><a class="project-link primary-link" href="https://tata-steel-machine-failure-prediction-cak.streamlit.app" target="_blank" rel="noreferrer">Live dashboard ↗</a><a class="project-link" href="https://github.com/chandraAkiran/Tata-Steel-Machine-Failure-Prediction" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-topline"><span class="project-category">CLASSIFICATION · FRAUD ANALYTICS</span><span class="project-id">03</span></div>
+          <div class="project-art art-fraud"><div class="fraud-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fraud-score">97.81<span>%</span><small>ROC-AUC</small></div></div>
+          <div class="project-body"><h3>Credit Card Fraud Detection</h3><p>An end-to-end imbalanced-classification workflow to identify potentially fraudulent transactions and explore risk through an interactive dashboard.</p><ul><li>Compared Random Forest, XGBoost and Logistic Regression.</li><li>Applied SMOTE only to training data and optimized threshold on validation data.</li><li>Supports individual and batch transaction analysis.</li></ul><div class="project-stack">Python · Pandas · scikit-learn · SMOTE · Random Forest · XGBoost · Streamlit</div><div class="project-links"><a class="project-link primary-link" href="https://credit-card-fraud-detection-cakiran.streamlit.app" target="_blank" rel="noreferrer">Live dashboard ↗</a><a class="project-link" href="https://github.com/chandraAkiran/Credit-Card-Fraud-Detection" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+        </article>
+
+        <article class="project-card reveal" data-category="analytics">
+          <div class="project-topline"><span class="project-category">SQL · BUSINESS INTELLIGENCE</span><span class="project-id">04</span></div>
+          <div class="project-art art-zomato"><div class="chart-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-caption">BUSINESS PERFORMANCE</div></div>
+          <div class="project-body"><h3>Zomato SQL Analytics</h3><p>A relational database and interactive dashboard for exploring customer behavior, restaurant performance, revenue trends and delivery operations.</p><ul><li>Designed a normalized relational model with 10 tables.</li><li>Used joins, CTEs, subqueries and window functions for analysis.</li><li>Built interactive Plotly analytics with filters and business KPIs.</li></ul><div class="project-stack">PostgreSQL · Neon · SQL · Python · Pandas · Plotly · Streamlit</div><div class="project-links"><a class="project-link primary-link" href="https://zomato-sql-analytics.streamlit.app" target="_blank" rel="noreferrer">Live dashboard ↗</a><a class="project-link" href="https://github.com/chandraAkiran/zomato-sql-analytics" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+        </article>
+      </div>
+      <p class="project-footnote">Project metrics are reproduced from the respective project documentation. Results are dataset-specific and should not be interpreted as guarantees of real-world performance.</p>
     </section>
 
-    <section class="section alt" id="projects">
+    <section class="section section-tint" id="experience">
       <div class="container">
-        <p class="eyebrow">SELECTED WORK</p><h2 class="section-title">Featured Projects</h2>
-        <div class="projects">
-          <article class="project featured">
-            <div><span class="tag">GENAI · RAG</span><h3>Enterprise GPT — AI Knowledge Assistant</h3>
-              <p>Full-stack enterprise knowledge assistant that answers natural-language questions from uploaded PDFs using Retrieval-Augmented Generation.</p>
-              <ul><li>PDF ingestion → chunking → embeddings → vector retrieval → grounded LLM responses</li>
-              <li>Multi-LLM support with Gemini and OpenAI plus LangChain agents</li>
-              <li>Supabase authentication, document metadata, chat history and file management</li></ul>
-              <div class="tech">Python · FastAPI · LangChain · Gemini · OpenAI · ChromaDB · Supabase · Next.js</div>
-              <div class="actions small">
-                <a class="btn primary" href="https://enterprise-gpt-self.vercel.app" target="_blank" rel="noreferrer">Live Demo ↗</a>
-                <a class="btn" href="https://github.com/chandraAkiran/enterprise-gpt" target="_blank" rel="noreferrer">GitHub ↗</a>
-              </div>
-            </div>
-            <div class="project-visual"><span>RAG</span><b>Enterprise AI</b><small>Documents → Embeddings → Retrieval → LLM</small></div>
-          </article>
-
-          <div class="project-grid">
-            <article class="project">
-              <span class="tag">MACHINE LEARNING · DEPLOYED</span>
-              <h3>Credit Card Fraud Detection — Machine Learning Classification</h3>
-              <p>Developed and deployed an end-to-end machine learning solution for detecting fraudulent credit-card transactions in a highly imbalanced dataset.</p>
-              <ul>
-                <li>Compared Logistic Regression and Random Forest with SMOTE-based class-imbalance handling</li>
-                <li>Optimized the classification threshold to improve fraud-detection performance</li>
-                <li>Built an interactive Streamlit dashboard for transaction analysis, risk visualization and model evaluation</li>
-              </ul>
-              <div class="metric-row">
-                <span><b>97.81%</b> ROC-AUC</span>
-                <span><b>82.54%</b> F1</span>
-                <span><b>94.55%</b> Precision</span>
-                <span><b>73.24%</b> Recall</span>
-              </div>
-              <div class="tech">Python · Pandas · scikit-learn · Random Forest · SMOTE · Streamlit</div>
-              <div class="actions small">
-                <a class="btn primary" href="https://credit-card-fraud-detection-cakiran.streamlit.app" target="_blank" rel="noreferrer">Live Demo ↗</a>
-                <a class="btn" href="https://github.com/chandraAkiran/Credit-Card-Fraud-Detection" target="_blank" rel="noreferrer">GitHub ↗</a>
-              </div>
-            </article>
-
-            <article class="project">
-              <span class="tag">SQL · BUSINESS INTELLIGENCE · DEPLOYED</span>
-              <h3>Zomato SQL Analytics — Relational Database &amp; Business Intelligence</h3>
-              <p>Designed and implemented a normalized relational database and transformed advanced SQL analysis into an interactive business analytics application.</p>
-              <ul>
-                <li>Modeled customers, restaurants, menu items, orders, payments, deliveries and reviews</li>
-                <li>Applied JOINs, aggregations, subqueries, CTEs and window functions</li>
-                <li>Analyzed revenue, customer behavior, restaurant performance and delivery efficiency</li>
-                <li>Deployed a Streamlit application presenting SQL-driven KPIs, trends and business insights</li>
-              </ul>
-              <div class="tech">PostgreSQL · SQL · Data Modeling · CTEs · Window Functions · Streamlit</div>
-              <div class="actions small">
-                <a class="btn primary" href="https://zomato-sql-analytics.streamlit.app" target="_blank" rel="noreferrer">Live Demo ↗</a>
-                <a class="btn" href="https://github.com/chandraAkiran/zomato-sql-analytics" target="_blank" rel="noreferrer">GitHub ↗</a>
-              </div>
-            </article>
-          </div>
+        <div class="section-heading reveal"><p class="eyebrow">04 / EXPERIENCE</p><h2>Learning by doing.<br>Growing through delivery.</h2></div>
+        <div class="experience-list">
+          <article class="experience-item reveal"><div class="experience-date">2023</div><div><h3>Data Analyst Intern <span>· GrowthPaay</span></h3><p>Collected data using Python, BeautifulSoup, Selenium and REST APIs; cleaned and validated 100K+ records; developed SQL queries and automated reporting workflows, reducing report-generation time by 40%.</p></div></article>
+          <article class="experience-item reveal"><div class="experience-date">2019 — 2020</div><div><h3>System Engineer <span>· Natrinai Technology Pvt. Ltd.</span></h3><p>Worked on Python-based workflows for data extraction, processing, validation and reporting, including browser automation with Selenium and Robot Framework.</p></div></article>
+          <article class="experience-item reveal"><div class="experience-date">2014 — 2016</div><div><h3>Data Operator <span>· Planning and Statistical Department</span></h3><p>Managed, cleaned and validated datasets and prepared analytical reports using Excel, Pivot Tables and structured data-processing techniques.</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="experience">
-      <p class="eyebrow">CAREER</p><h2 class="section-title">Experience</h2>
-      <div class="timeline">
-        <article><div class="when">2023</div><div><h3>Data Analyst Intern <span>· GrowthPaay</span></h3><p>Collected data through Python, BeautifulSoup, Selenium and REST APIs; cleaned and validated 100K+ records; developed SQL queries and automated reporting workflows, reducing report-generation time by 40%.</p></div></article>
-        <article><div class="when">2019–20</div><div><h3>System Engineer <span>· Natrinai Technology Pvt. Ltd.</span></h3><p>Built Python workflows for extraction, processing, validation and reporting, and automation using Selenium and Robot Framework.</p></div></article>
-        <article><div class="when">2014–16</div><div><h3>Data Operator <span>· Planning and Statistical Department</span></h3><p>Managed, cleaned and validated government datasets in Excel and prepared analytical reports using Pivot Tables and data-processing techniques.</p></div></article>
+    <section class="section container" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">05 / EDUCATION</p><h2>Strong foundations.<br>Continuous learning.</h2></div>
+      <div class="education-grid">
+        <article class="education-card reveal"><span class="education-date">2013 — 2016</span><h3>M.Tech, Computer Science</h3><p>MATS University · Raipur, Chhattisgarh</p></article>
+        <article class="education-card reveal"><span class="education-date">2010 — 2013</span><h3>B.E., Computer Science</h3><p>CSVTU · Bhilai, Chhattisgarh</p></article>
       </div>
+      <div class="certifications reveal"><p class="eyebrow">CERTIFICATIONS & LEARNING</p><div class="cert-chips"><span>IBM Data Science Professional Certificate</span><span>Masai School — Data Analytics</span><span>Python for Data Science & Machine Learning — Udemy</span></div></div>
     </section>
 
-    <section class="section alt" id="education">
-      <div class="container">
-        <p class="eyebrow">BACKGROUND</p><h2 class="section-title">Education & Certifications</h2>
-        <div class="edu-grid">
-          <article><span>2013–2016</span><h3>MTech in Computer Science</h3><p>MATS University, Raipur, Chhattisgarh</p></article>
-          <article><span>2010–2013</span><h3>BE in Computer Science</h3><p>CSVTU, Bhilai, Chhattisgarh</p></article>
-        </div>
-        <div class="certs"><span>IBM Data Science Professional Certificate</span><span>Masai School — Data Analytics</span><span>Python for Data Science & ML — Udemy</span></div>
-      </div>
-    </section>
-
-    <section class="section contact container" id="contact">
-      <p class="eyebrow">LET'S CONNECT</p>
-      <h2>Open to Junior Data Scientist, ML and Data roles.</h2>
-      <p>Based in Bengaluru, India · Open to worldwide / APAC remote opportunities.</p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:c9a9kiran@gmail.com">Email Me</a>
-        <a class="btn" href="https://www.linkedin.com/in/chandra-a-kiran-176743184" target="_blank">LinkedIn</a>
-      </div>
+    <section class="section container" id="contact">
+      <div class="contact-panel reveal"><p class="eyebrow">06 / GET IN TOUCH</p><h2>Have a problem worth<br><span class="gradient-text">solving with data?</span></h2><p>I'm open to opportunities across Data Science, Machine Learning and Applied AI. Let's connect.</p><div class="contact-actions"><a class="button button-primary" href="mailto:c9a9kiran@gmail.com">Send me an email ↗</a><a class="button button-secondary" href="https://www.linkedin.com/in/chandra-a-kiran/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div><span class="contact-location">Bengaluru, India · Open to suitable remote opportunities</span></div>
     </section>
   </main>
-  <footer><div class="container">© <span id="year"></span> Chandra Akash Kiran · Built for Data Science & AI.</div></footer>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Chandra Akash Kiran. Built with curiosity and code.</span><a href="#home">Back to top ↑</a></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
